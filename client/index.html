@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Bootstrap demo</title>
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB"
+      crossorigin="anonymous"
+    />
+    <link rel="stylesheet" href="style.css" />
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <div class="root">
+      <button
+        type="button"
+        class="btn btn-primary"
+        onclick="one_request('http://localhost:5000/')"
+      >
+        One request
+      </button>
+      <button
+        type="button"
+        class="btn btn-danger"
+        onclick="flood_target('http://localhost:5000/')"
+      >
+        Flood Target !
+      </button>
+      <label for="txt">DATA:</label><br />
+      <pre id="slot"></pre>
+    </div>
+
+    <footer>
+      For the flood target function, we will stick to 10 requests for now. i
+      don't want to shoot my self in the foot ;&#41;
+    </footer>
+  </body>
+</html>

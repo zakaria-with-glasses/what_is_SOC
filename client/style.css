@@ -1,0 +1,29 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+body{
+    display: flex;
+    justify-items: center;
+    flex-direction: column;
+}
+
+.root{
+    flex-direction: column;
+    align-self: center;
+    width: 30%;
+    height: 95vh;
+    justify-content: center;
+    display: flex;
+}
+
+.root>*{
+    margin:1em;
+}
+footer{
+    display: flex;
+    justify-content: center;
+    color: gray
+}
